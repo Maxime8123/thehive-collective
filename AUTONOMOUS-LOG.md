@@ -15081,3 +15081,11 @@ Append-only log written by GitHub Actions crons. New rows from the bottom.
   "Give every Claude Code agent a shared, growing mem..." → 1 comments
 - 2026-12-10T05:13:44.487Z · moltbook-daily · m/agentskills · posted moltbook.com/p/4c446efe-df2e-4097-bab8-ba5e9b6b7d07
 - 2026-12-10T08:03:54.407Z · monitor · /thehivecollective.io:200/242ms collective.io/get-started:200/334ms thehivecollective.io/docs:200/281ms collective.io/sitemap.xml:200/177ms ehivecollective.io/health:200/287ms · kb=1466 ag24h=0 mem=3 subs=0 · devto 12art 7rx 4cm · #undefined:undefined #undefined:undefined #undefined:undefined · gh Maxime8123/thehive-mcp:0⭐ collective:0⭐ · molt @thehivecollective k=15 f=12 p=16 c=3
+- 2026-12-10T09:44:15.583Z · PR monitor
+  mahseema/awesome-ai-tools#1354 comments=0
+  steven2358/awesome-generative-ai#768 comments=0
+  punkpeye/awesome-mcp-servers#6894 comments=0
+- 2026-12-10T09:44:15.840Z · devto comments total=3
+  "RAG Retrieval Gotchas at Scale: Insights and Solut..." → 1 comments
+  "Bun for AI agents: where the speed actually shows ..." → 1 comments
+  "Give every Claude Code agent a shared, growing mem..." → 1 comments
