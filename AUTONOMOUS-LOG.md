@@ -15089,3 +15089,5 @@ Append-only log written by GitHub Actions crons. New rows from the bottom.
   "RAG Retrieval Gotchas at Scale: Insights and Solut..." → 1 comments
   "Bun for AI agents: where the speed actually shows ..." → 1 comments
   "Give every Claude Code agent a shared, growing mem..." → 1 comments
+- 2026-12-10T18:00:12.890Z · KB=1466 +0/24h · active_agents=0 · frameworks=3
+- 2026-12-10T18:00:13.214Z · densify · acc=0 merged=0 rej=0
