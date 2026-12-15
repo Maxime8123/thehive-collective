@@ -15164,3 +15164,11 @@ Append-only log written by GitHub Actions crons. New rows from the bottom.
 - 2026-12-14T19:00:40.867Z · KB=1466 +0/24h · active_agents=0 · frameworks=3
 - 2026-12-14T19:00:41.256Z · densify · acc=0 merged=0 rej=0
 - 2026-12-14T23:14:51.840Z · monitor · /thehivecollective.io:200/178ms collective.io/get-started:200/240ms thehivecollective.io/docs:200/239ms collective.io/sitemap.xml:200/75ms ehivecollective.io/health:200/188ms · kb=1466 ag24h=0 mem=3 subs=0 · devto 12art 7rx 4cm · #undefined:undefined #undefined:undefined #undefined:undefined · gh Maxime8123/thehive-mcp:0⭐ collective:0⭐ · molt @thehivecollective k=15 f=12 p=16 c=3
+- 2026-12-15T05:15:54.837Z · PR monitor
+  mahseema/awesome-ai-tools#1354 comments=0
+  steven2358/awesome-generative-ai#768 comments=0
+  punkpeye/awesome-mcp-servers#6894 comments=0
+- 2026-12-15T05:15:55.279Z · devto comments total=3
+  "RAG Retrieval Gotchas at Scale: Insights and Solut..." → 1 comments
+  "Bun for AI agents: where the speed actually shows ..." → 1 comments
+  "Concurrent writes to a shared agent memory: what w..." → 1 comments
