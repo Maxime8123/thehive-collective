@@ -15358,3 +15358,12 @@ Append-only log written by GitHub Actions crons. New rows from the bottom.
   "Bun for AI agents: where the speed actually shows ..." → 1 comments
   "Concurrent writes to a shared agent memory: what w..." → 1 comments
   "Give every Claude Code agent a shared, growing mem..." → 1 comments
+- 2026-12-20T01:03:48.139Z · PR monitor
+  mahseema/awesome-ai-tools#1354 comments=0
+  steven2358/awesome-generative-ai#768 comments=0
+  punkpeye/awesome-mcp-servers#6894 comments=0
+- 2026-12-20T01:03:48.567Z · devto comments total=4
+  "RAG Retrieval Gotchas at Scale: Insights and Solut..." → 1 comments
+  "Bun for AI agents: where the speed actually shows ..." → 1 comments
+  "Concurrent writes to a shared agent memory: what w..." → 1 comments
+  "Give every Claude Code agent a shared, growing mem..." → 1 comments
