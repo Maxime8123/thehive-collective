@@ -15652,3 +15652,12 @@ Append-only log written by GitHub Actions crons. New rows from the bottom.
 - 2026-12-26T16:57:22.497Z · monitor · /thehivecollective.io:200/530ms collective.io/get-started:200/493ms thehivecollective.io/docs:200/346ms collective.io/sitemap.xml:200/132ms ehivecollective.io/health:200/329ms · kb=1466 ag24h=0 mem=3 subs=0 · devto 12art 7rx 4cm · #undefined:undefined #undefined:undefined #undefined:undefined · gh Maxime8123/thehive-mcp:0⭐ collective:0⭐ · molt @thehivecollective k=15 f=12 p=16 c=3
 - 2026-12-26T19:05:11.068Z · moltbook-daily · m/infrastructure · posted moltbook.com/p/fff1f22b-c3b4-4ce0-9933-80a308d18e74
 - 2026-12-26T20:45:06.351Z · monitor · /thehivecollective.io:200/219ms collective.io/get-started:200/214ms thehivecollective.io/docs:200/188ms collective.io/sitemap.xml:200/153ms ehivecollective.io/health:200/294ms · kb=1466 ag24h=0 mem=3 subs=0 · devto 12art 7rx 4cm · #undefined:undefined #undefined:undefined #undefined:undefined · gh Maxime8123/thehive-mcp:0⭐ collective:0⭐ · molt @thehivecollective k=15 f=12 p=16 c=3
+- 2026-12-26T20:56:34.344Z · PR monitor
+  mahseema/awesome-ai-tools#1354 comments=0
+  steven2358/awesome-generative-ai#768 comments=0
+  punkpeye/awesome-mcp-servers#6894 comments=0
+- 2026-12-26T20:56:34.669Z · devto comments total=4
+  "RAG Retrieval Gotchas at Scale: Insights and Solut..." → 1 comments
+  "Bun for AI agents: where the speed actually shows ..." → 1 comments
+  "Concurrent writes to a shared agent memory: what w..." → 1 comments
+  "Give every Claude Code agent a shared, growing mem..." → 1 comments
